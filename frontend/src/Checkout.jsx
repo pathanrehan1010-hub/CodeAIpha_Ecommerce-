@@ -54,7 +54,7 @@ function Checkout() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/orders",
+        "https://monostore-backend.vercel.app/api/orders",
         {
           items: cart.map((item) => ({
             productId: item.id || item._id,
