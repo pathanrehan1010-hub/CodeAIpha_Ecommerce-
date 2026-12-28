@@ -40,7 +40,7 @@ function AdminDashboard() {
   const token = localStorage.getItem("token");
 
   const adminAPI = axios.create({
-    baseURL: "http://localhost:5000/api/admin",
+    baseURL: "https://monostore-backend.vercel.app/api/admin",
     headers: {
       Authorization: `Bearer ${token}`,
     },

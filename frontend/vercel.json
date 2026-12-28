@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+            "success": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
