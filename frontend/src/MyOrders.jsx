@@ -21,7 +21,7 @@ function MyOrders() {
 
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/orders/my-orders",
+          "https://monostore-backend.vercel.app/api/orders/my-orders",
           {
             headers: {
               Authorization: `Bearer ${token}`,
