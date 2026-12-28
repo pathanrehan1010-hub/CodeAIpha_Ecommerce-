@@ -53,7 +53,7 @@ function App() {
     const fetchProducts = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/products"
+          "https://monostore-backend.vercel.app/api/products"
         );
 
         const productList = response.data.products || [];
