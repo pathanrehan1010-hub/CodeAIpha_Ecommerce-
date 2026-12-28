@@ -30,11 +30,9 @@ function MyOrders() {
         );
 
         setOrders(response.data.orders || []);
-      } catch (err) {
-        setError(
-          err.response?.data?.message ||
-          "Unable to load your orders."
-        );
+      } catch (error) {
+        console.log("My Orders Error:", error.response?.data || error.message);
+        alert(error.response?.date?.message || error.message);
       } finally {
         setLoading(false);
       }
